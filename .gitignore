@@ -1,0 +1,12 @@
+.idea/
+.gradle/
+build/
+out/
+*.iml
+.DS_Store
+**/bin
+cassandra_data/
+
+.drone/
+config.bat
+node_modules
